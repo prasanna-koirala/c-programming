@@ -1,4 +1,4 @@
-/*
+
 1)WAP TO FIND GREATEST NUMBER AMONG THREE NUMBERS USING TERNERY OPERATOR
 #include<stdio.h>
 int main()
@@ -201,9 +201,10 @@ if(n>0)
 							}}
 							while(n!=0);
 					 printf("Sum = %d", s);
-					 return 0;}*/
-					 #include <stdio.h>
+					 return 0;}
+11)WAP TO FIND THE FIBONACI SERIES UPTO NTH TERM ENTERED BY USER
 
+#include <stdio.h>
 int main()
 {
     int n, i;
