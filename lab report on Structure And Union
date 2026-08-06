@@ -1,0 +1,617 @@
+//create a structure named "student" with members name,age,and total marks. and wap to input data of two input data of two students and display their information.
+#include<stdio.h>
+#include<string.h>
+struct student{
+	char name[50];
+	int age;
+	float mark;
+};
+int main()
+{
+	struct student a,b;
+	printf("Enter name of first student:");
+	fgets(a.name,50,stdin);
+	a.name[strlen(a.name)-1]='\0';
+	printf("Enter age:");
+	scanf("%d",&a.age);
+	printf("Enter total marks:");
+	scanf("%f",&a.mark);
+	
+	
+	 
+	printf("Enter name of first student:");
+	scanf(" %50[^\n]s",b.name);                                        
+	printf("Enter age:");
+	scanf("%d",&b.age);
+	printf("Enter total marks:");
+	scanf("%f",&b.mark);
+	
+	printf("The record of two student are:\n");
+	printf("%s\t%d\t%f\t",a.name,a.age,a.mark);
+	printf("\n");
+	printf("%s\t%d\t%f\t",b.name,b.age,b.mark);
+	return 0;
+	
+}
+
+//defined structure named circle with member radius. wap to calc area and perimeter of two circle and display result.
+#include<stdio.h>
+struct circle{
+	float radius;
+	}c[2];
+	
+int main()
+{
+	int i;
+	float area,per;
+	for(i=0; i<2; i++)
+	{
+	printf("Enter radius of circle:\n");
+	scanf("%f",&c[i].radius);
+	}
+	
+	for(i=0; i<2; i++)
+	{
+		area=3.1415*c[i].radius*c[i].radius;
+		per=2*3.1415*c[i].radius;	
+		printf("The area and perimeter of %dst circle is:",i);
+		printf("%f,%f",area,per);
+		printf("\n");
+	}
+	return 0;
+}
+
+
+//wap using structure that reads record of 5 student with members roll,name,address and marks.and display the record of student who have obtained greater than 250 marks.
+
+#include<stdio.h>
+#include<string.h>
+
+struct student{
+	char name[50];
+	char address[50];
+	int roll;
+	float mark;
+}s[2];
+
+int main()
+{	
+	int i;
+	for(i=0; i<2; i++)
+	{
+	printf("Enter name of student:");
+	scanf(" %50[^\n]s",s[i].name);
+	
+	printf("Enter address:");
+	scanf(" %50[^\n]s",s[i].address);
+	
+	printf("Enter roll number:");
+	scanf("%d",&s[i].roll);	
+	
+	printf("Enter mark:");
+	scanf("%f",&s[i].mark);
+	
+	printf("\n");
+	}
+	
+	printf("The output of students are:\n");
+	printf("Name\t Address\t Roll\t Mark\n");
+	for(i=0; i<2; i++)
+	{
+		if(s[i].mark>250)
+	printf("%s\t%s\t%d\t%f\t\n",s[i].name,s[i].address,s[i].roll,s[i].mark);
+	}
+	return 0;
+}
+
+
+
+//create a structure named book with members book_name, price and author-name then take input for 10 records of book and then print the name of author having the price of book greater than 1000.
+#include<stdio.h>
+#include<string.h>
+struct book{
+	char book_name[50];
+	char author_name[50];
+	int price;	
+}b[2];
+
+int main()
+{
+	int i;
+	for(i=0; i<2; i++)
+	{
+		printf("Enter name of book:");
+		scanf(" %50[^\n]s",b[i].book_name);
+		printf("Enter author name:");
+		scanf(" %50[^\n]s",b[i].author_name);
+		printf("Enter price:");
+		scanf("%d",&b[i].price);
+		printf("\n");
+		
+	}
+	
+	printf("The author of book are:\n");
+	for(i=0; i<2; i++)
+	{
+		if(b[i].price>1000)
+		{
+			printf("%s",b[i].author_name);
+		}
+	}
+	return 0;
+}
+
+//create a union named person with members name,age and salary. input data of 2 personand display their information
+#include<stdio.h>
+#include<string.h>
+union person{
+	char name[50];
+	int age;
+	int salary;
+	
+}p[2];
+ int main()
+ {
+ 	int i;
+ 	for(i=0; i<2; i++)
+ 	{
+ 		printf("Enter name of person:");
+ 		scanf(" %50[^\n]s",p[i].name);
+ 		printf("The entered name is %s\n",p[i].name);
+ 		
+ 		printf("Enter age:");
+ 		scanf("%d",&p[i].age);
+ 		printf("The entered age is %d\n",p[i].age);
+ 		
+ 		printf("Enter salary:");
+ 		scanf("%d",&p[i].salary);
+ 		printf("The entered salary is %d\n",p[i].salary);
+ 		printf("\n");
+	 }
+	 return 0;
+ }
+
+//create a structure named time with members hr,min,sec. input two times and display the sum
+#include<stdio.h>
+struct time{
+	int hr;
+	int min;
+	int sec;
+}t[2];
+
+int main()
+{
+	int i,sum=0;
+	for(i=0; i<2; i++)
+	{
+		printf("Enter hour:");
+		scanf("%d",&t[i].hr);
+		
+		printf("Enter min:");
+		scanf("%d",&t[i].min);
+		
+		printf("Enter sec:");
+		scanf("%d",&t[i].sec);
+		
+		sum=sum+t[i].hr+t[i].min+t[i].sec;
+		
+		printf("\n");
+	}
+	printf("The output of all time sum is:%d",sum);
+}
+
+//create a structure named "student" with members name,age,and total marks. and wap to input data of two input data of two students and display their information.
+#include<stdio.h>
+#include<string.h>
+struct student{
+	char name[50];
+	int age;
+	float mark;
+};
+int main()
+{
+	struct student a,b;
+	printf("Enter name of first student:");
+	fgets(a.name,50,stdin);
+	a.name[strlen(a.name)-1]='\0';
+	printf("Enter age:");
+	scanf("%d",&a.age);
+	printf("Enter total marks:");
+	scanf("%f",&a.mark);
+	
+	
+	 
+	printf("Enter name of first student:");
+	scanf(" %50[^\n]s",b.name);                                        
+	printf("Enter age:");
+	scanf("%d",&b.age);
+	printf("Enter total marks:");
+	scanf("%f",&b.mark);
+	
+	printf("The record of two student are:\n");
+	printf("%s\t%d\t%f\t",a.name,a.age,a.mark);
+	printf("\n");
+	printf("%s\t%d\t%f\t",b.name,b.age,b.mark);
+	return 0;
+	
+}
+
+//defined structure named circle with member radius. wap to calc area and perimeter of two circle and display result.
+#include<stdio.h>
+struct circle{
+	float radius;
+	}c[2];
+	
+int main()
+{
+	int i;
+	float area,per;
+	for(i=0; i<2; i++)
+	{
+	printf("Enter radius of circle:\n");
+	scanf("%f",&c[i].radius);
+	}
+	
+	for(i=0; i<2; i++)
+	{
+		area=3.1415*c[i].radius*c[i].radius;
+		per=2*3.1415*c[i].radius;	
+		printf("The area and perimeter of %dst circle is:",i);
+		printf("%f,%f",area,per);
+		printf("\n");
+	}
+	return 0;
+}
+
+
+//wap using structure that reads record of 5 student with members roll,name,address and marks. Now, display the record of student who have obtained greater than 250 marks.
+
+#include<stdio.h>
+#include<string.h>
+
+struct student{
+	char name[50];
+	char address[50];
+	int roll;
+	float mark;
+}s[2];
+
+int main()
+{	
+	int i;
+	for(i=0; i<2; i++)
+	{
+	printf("Enter name of student:");
+	scanf(" %50[^\n]s",s[i].name);
+	
+	printf("Enter address:");
+	scanf(" %50[^\n]s",s[i].address);
+	
+	printf("Enter roll number:");
+	scanf("%d",&s[i].roll);	
+	
+	printf("Enter mark:");
+	scanf("%f",&s[i].mark);
+	
+	printf("\n");
+	}
+	
+	printf("The output of students are:\n");
+	printf("Name\t Address\t Roll\t Mark\n");
+	for(i=0; i<2; i++)
+	{
+		if(s[i].mark>250)
+	printf("%s\t%s\t%d\t%f\t\n",s[i].name,s[i].address,s[i].roll,s[i].mark);
+	}
+	return 0;
+}
+
+
+
+//create a structure named book with members book_name, price and author-name then take input for 10 records of book and then print the name of author having the price of book greater than 1000.
+#include<stdio.h>
+#include<string.h>
+struct book{
+	char book_name[50];
+	char author_name[50];
+	int price;	
+}b[2];
+
+int main()
+{
+	int i;
+	for(i=0; i<2; i++)
+	{
+		printf("Enter name of book:");
+		scanf(" %50[^\n]s",b[i].book_name);
+		printf("Enter author name:");
+		scanf(" %50[^\n]s",b[i].author_name);
+		printf("Enter price:");
+		scanf("%d",&b[i].price);
+		printf("\n");
+		
+	}
+	
+	printf("The author of book are:\n");
+	for(i=0; i<2; i++)
+	{
+		if(b[i].price>1000)
+		{
+			printf("%s\n",b[i].author_name);
+		}
+	}
+	return 0;
+}
+
+
+//create a structure "Employee" having name,address,salary and age as member and take input from user for 5 record and then display name of employee having age between 40 & 50. 
+#include<stdio.h>
+#include<string.h>
+struct Employee{
+	char name[50];
+	char address[50];
+	float salary;
+	int age;
+}E[5];
+
+int main()
+{
+	int i;
+	for(i=0; i<5; i++)
+	{
+		printf("Enter name of employee:");
+		scanf(" %50[^\n]s",E[i].name);
+		printf("Enter address:");
+		scanf(" %50[^\n]s",E[i].address);
+		printf("Enter salary:");
+		scanf("%f",&E[i].salary);
+		printf("Enter age:");
+		scanf("%d",&E[i].age);
+		printf("\n");
+	}
+	
+	printf("The name of employee are:\n");
+	for(i=0; i<5; i++)
+	{
+		if(E[i].age>40 && E[i].age<50)
+		printf("%s\n",E[i].name);
+	}
+	return 0;
+}
+
+
+//create a union named person with members name,age and salary. input data of 2 person and display their information
+#include<stdio.h>
+#include<string.h>
+union person{
+	char name[50];
+	int age;
+	int salary;
+	
+}p[2];
+ int main()
+ {
+ 	int i;
+ 	for(i=0; i<2; i++)
+ 	{
+ 		printf("Enter name of person:");
+ 		scanf(" %50[^\n]s",p[i].name);
+ 		printf("The entered name is %s\n",p[i].name);
+ 		
+ 		printf("Enter age:");
+ 		scanf("%d",&p[i].age);
+ 		printf("The entered age is %d\n",p[i].age);
+ 		
+ 		printf("Enter salary:");
+ 		scanf("%d",&p[i].salary);
+ 		printf("The entered salary is %d\n",p[i].salary);
+ 		printf("\n");
+	 }
+	 return 0;
+ }
+ 
+
+ 
+//create a structure named time with members hr,min,sec. input two times and display the sum
+#include<stdio.h>
+struct time{
+	int hr;
+	int min;
+	int sec;
+}t[2];
+
+int main()
+{
+	int i,sum=0;
+	for(i=0; i<2; i++)
+	{
+		printf("Enter hour:");
+		scanf("%d",&t[i].hr);
+		
+		printf("Enter min:");
+		scanf("%d",&t[i].min);
+		
+		printf("Enter sec:");
+		scanf("%d",&t[i].sec);
+		
+		sum=sum+t[i].hr+t[i].min+t[i].sec;
+		
+		printf("\n");
+	}
+	printf("The output of all time sum is:%d",sum);
+}
+
+//wap to find sum of two complex number input by user using structure.
+#include<stdio.h>
+struct complex{
+	int real;
+	int img;
+}a,b;
+
+int main()
+{	
+	int sum_real,sum_img;
+	printf("Enter first complex number real part:");
+	scanf("%d",&a.real);
+	
+	printf("Enter first complex number imaginary part:");
+	scanf("%d",&a.img);
+	
+	printf("Enter second complex number real part:");
+	scanf("%d",&b.real);
+	
+	printf("Enter second complex number imaginary part:");
+	scanf("%d",&b.img);
+	
+	sum_real=a.real+b.real;
+	sum_img=a.img+b.img;
+	
+	printf("The sum of complex number is: %d+%di",sum_real,sum_img);
+	
+}
+
+//Create a structure named student with members name, id and GPA. Input record of 3 students and display the information using pointer variable.
+#include<stdio.h>
+struct student{
+}s[3];
+char name[50];
+int id;
+float gpa;
+int main()
+{
+struct student *p[3];
+p[0]=&s[0];
+p[1]=&s[1];
+p[2]=&s[2];
+int i;
+for(i=0; i<3; i++)
+ {
+}
+printf("Enter member name:");
+scanf("%50[^\n]s",p[i]->name);
+printf("Enter member id:");
+scanf("%d",&p[i]->id);
+printf("Enter member GPA:");
+scanf("%f",&(*p[i]).gpa);
+printf("\n");
+printf("The outputs are:\n")
+;
+printf("NAME\ID\tGPA\n");
+for( i=0; i<3; i++)
+{
+printf("%s\t%d\t%f\n",(*p[i]).name,(*p[i]).id,(*p[i]).gpa);
+}
+return 0;
+}
+
+
+//passing structure to function
+#include<stdio.h>
+#include<string.h>
+struct student{
+	int id;
+	char name[50];
+	float mark;
+};
+void check(struct student s[], int, float);
+int main()
+{
+	int n;
+	printf("Enter no of student:");
+	scanf("%d",&n);
+	
+	struct student s[n];
+	int i;
+	
+	for(i=0; i<n; i++)
+	{
+		printf("Enter student id:");
+		scanf("%d",&s[i].id);
+		printf("Enter name:");
+		scanf(" %50[^\n]s",s[i].name);
+		printf("Enter total mark:");
+		scanf("%f",&s[i].mark);
+		printf("\n");
+	}
+	float avg=0;
+	for(i=0; i<n; i++)
+	{
+		avg=avg+s[i].mark;
+	}
+	avg=avg/n;
+	printf("The average is=%f",avg);
+	check(s,n,avg);
+	return 0;
+	
+}
+void check(struct student s[], int n, float avg)
+{
+	
+	int i;
+	printf("The output are:\n");
+	printf("Id\t Name\t Mark\n");
+	for(i=0; i<n; i++)
+	{
+		if(s[i].mark>avg)
+		{
+			printf("%d\t %s\t %f\n",s[i].id,s[i].name,s[i].mark);
+		}
+	}
+}
+
+
+#include<stdio.h>
+#include<string.h>
+int matrix(int row,int col,int mat[row][col]);
+int main()
+{
+	int row,col;
+	printf("Enter row and column of matrix:");
+	scanf("%d%d",&row,&col);
+	int mat[row][col];
+	int i,j;
+	printf("Enter matrix element:");
+	for(i=0; i<row; i++)
+	{
+		for(j=0; j<col; j++)
+		{
+		scanf("%d",&mat[i][j]);	
+		}
+	}
+	
+	matrix(row,col,mat);
+	return 0;
+}
+
+int matrix(int row,int col,int mat[row][col])
+{
+	int i,j,k,l,temp;
+	for(i=0; i<row; i++)
+	{
+		for(j=0; j<col; j++)
+		{
+			for(k=0; k<row; k++)
+			{
+				for(l=0; l<col; l++)
+				{
+					if(mat[i][j]<mat[k][l])
+					{
+						temp=mat[i][j];
+						mat[i][j]=mat[k][l];
+						mat[k][l]=temp;
+					}
+				}
+			}
+		}
+	}
+	
+	for(i=0; i<row; i++)
+	{
+		for(j=0; j<col; j++)
+		{
+		printf("%d\t",mat[i][j]);	
+		}
+		printf("\n");
+	}
+	
+}
